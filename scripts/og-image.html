@@ -1,0 +1,238 @@
+<!doctype html>
+<!--
+  Source for public/og.png (1200x630). After editing, re-render:
+
+    node scripts/og-image.mjs
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=block"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      body {
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+        position: relative;
+        font-family: "Geist", system-ui, sans-serif;
+        color: #111111;
+        background:
+          radial-gradient(900px 620px at 88% 50%, #f5e3df 0%, rgba(245, 227, 223, 0) 70%), #fbfbfa;
+      }
+
+      /* Rings echo the logo, centred behind the cards. */
+      .ring {
+        position: absolute;
+        border: 2px solid #9a3f4b;
+        border-radius: 50%;
+        left: 900px;
+        top: 315px;
+        transform: translate(-50%, -50%);
+      }
+      .ring.a {
+        width: 520px;
+        height: 520px;
+        opacity: 0.16;
+      }
+      .ring.b {
+        width: 840px;
+        height: 840px;
+        opacity: 0.1;
+      }
+
+      .copy {
+        position: absolute;
+        left: 76px;
+        top: 0;
+        height: 630px;
+        width: 520px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .logo {
+        width: 104px;
+        height: 104px;
+        margin-bottom: 36px;
+        filter: drop-shadow(0 6px 16px rgba(154, 63, 75, 0.18));
+      }
+      h1 {
+        font-size: 88px;
+        font-weight: 700;
+        letter-spacing: -0.045em;
+        line-height: 1;
+      }
+      .tagline {
+        margin-top: 24px;
+        font-size: 36px;
+        line-height: 1.25;
+        letter-spacing: -0.015em;
+        color: #5a5a5a;
+      }
+      .url {
+        margin-top: 36px;
+        font-size: 26px;
+        font-weight: 500;
+        color: #9a3f4b;
+      }
+
+      .cards {
+        position: absolute;
+        left: 650px;
+        top: 62px;
+        width: 560px;
+        transform: rotate(-3deg);
+        transform-origin: 0 50%;
+      }
+      .place {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin: 0 0 18px 6px;
+        font-size: 19px;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #8a8a8a;
+      }
+      .place svg {
+        width: 22px;
+        height: 22px;
+        stroke: #9a3f4b;
+      }
+      .card {
+        background: #ffffff;
+        border: 1px solid rgba(15, 15, 15, 0.08);
+        border-radius: 22px;
+        padding: 24px 28px;
+        margin-bottom: 18px;
+        box-shadow:
+          0 1px 2px rgba(15, 15, 15, 0.04),
+          0 14px 36px rgba(110, 50, 58, 0.1);
+      }
+      .card.selected {
+        border-color: #3b6cdc;
+        box-shadow:
+          0 0 0 4px rgba(59, 108, 220, 0.14),
+          0 14px 36px rgba(110, 50, 58, 0.1);
+      }
+      .who {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+      .avatar {
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        font-size: 23px;
+        font-weight: 600;
+      }
+      .name {
+        font-size: 28px;
+        font-weight: 600;
+        letter-spacing: -0.015em;
+      }
+      .seen {
+        font-size: 20px;
+        color: #9a9a9a;
+        margin-left: -4px;
+      }
+      .note {
+        margin-top: 14px;
+        font-size: 22px;
+        line-height: 1.35;
+        color: #5a5a5a;
+        white-space: nowrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="a ring"></div>
+    <div class="b ring"></div>
+
+    <div class="copy">
+      <svg class="logo" viewBox="0 0 1024 1024">
+        <rect width="1024" height="1024" rx="231" fill="#f5e3df" />
+        <circle
+          cx="512"
+          cy="512"
+          r="213"
+          fill="none"
+          stroke="#9a3f4b"
+          stroke-width="6.4"
+          opacity="0.35"
+        />
+        <circle
+          cx="512"
+          cy="512"
+          r="341"
+          fill="none"
+          stroke="#9a3f4b"
+          stroke-width="6.4"
+          opacity="0.25"
+        />
+        <circle cx="512" cy="512" r="85" fill="#9a3f4b" />
+        <circle cx="661" cy="358" r="38" fill="#9a3f4b" />
+        <circle cx="290" cy="606" r="47" fill="#9a3f4b" />
+        <circle cx="742" cy="725" r="34" fill="#9a3f4b" />
+        <circle cx="427" cy="196" r="30" fill="#9a3f4b" />
+      </svg>
+      <h1>MyRegulars</h1>
+      <p class="tagline">Remember the people at the places you go.</p>
+      <p class="url">myregulars.app</p>
+    </div>
+
+    <div class="cards">
+      <div class="place">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+          />
+          <circle cx="12" cy="10" r="3" />
+        </svg>
+        Blackbird Café
+      </div>
+      <div class="card">
+        <div class="who">
+          <div class="avatar" style="background: #f1e1cf; color: #4a3113">D</div>
+          <span class="name">Dev</span>
+          <span class="seen">yesterday</span>
+        </div>
+        <p class="note">Oat flat white. Runs a design studio nearby.</p>
+      </div>
+      <div class="card selected">
+        <div class="who">
+          <div class="avatar" style="background: #d9e5fb; color: #1b2f5c">A&amp;</div>
+          <span class="name">Amélie &amp; Jacques</span>
+          <span class="seen">2d ago</span>
+        </div>
+        <p class="note">Share the seasonal galette. French speakers.</p>
+      </div>
+      <div class="card">
+        <div class="who">
+          <div class="avatar" style="background: #dcefe2; color: #17402a">P</div>
+          <span class="name">Priya</span>
+          <span class="seen">3d ago</span>
+        </div>
+        <p class="note">Matcha, no sweetener. Architect, back table.</p>
+      </div>
+    </div>
+  </body>
+</html>
