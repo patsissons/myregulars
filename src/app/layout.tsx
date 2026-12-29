@@ -16,23 +16,40 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const description = "Remember the people at the places you go.";
+
+// Link previews need absolute URLs, so they always point at the production
+// host. public/og.png is rendered by scripts/og-image.mjs.
+const previewImage = {
+  url: "/og.png",
+  type: "image/png",
+  width: 1200,
+  height: 630,
+  alt: "MyRegulars: remember the people at the places you go. The logo and name beside a list of regulars at Blackbird Café, each with a short note.",
+};
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://myregulars.app"),
   title: {
     default: "MyRegulars",
     template: "%s | MyRegulars",
   },
-  description: "Remember the people at the places you go.",
+  description,
   applicationName: "MyRegulars",
   openGraph: {
     type: "website",
     siteName: "MyRegulars",
     title: "MyRegulars",
-    description: "Remember the people at the places you go.",
+    description,
+    url: "/",
+    locale: "en_US",
+    images: [previewImage],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "MyRegulars",
-    description: "Remember the people at the places you go.",
+    description,
+    images: [previewImage],
   },
 };
 
